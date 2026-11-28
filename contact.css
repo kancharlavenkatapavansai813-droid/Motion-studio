@@ -1,0 +1,137 @@
+.contact{
+    padding: 90px 0;
+    background: #ececdb;
+    color:black;
+}
+.contact-container{
+    width: 90%;
+    max-width:1100px;
+    margin: auto;
+}
+.contact-header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 50px;
+}
+.contact-lable{
+    font-size: 11px;
+    letter-spacing: 2px;
+    color:#8a6a45;
+}
+.contact-container p{
+    position: relative;
+    top: -125px;
+    left: 699px;
+}
+.contact-header h2{
+    margin: 15px 0;
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: -2px;
+}
+.contact-header h2 span{
+    display:flex;
+    color:#77776d;
+}
+.contact-intro{
+    max-width: 240px;
+    color: #3313e7;
+    line-height: 1,6;
+}
+.contact-main{
+    display:grid;
+    grid-template-columns:1fr 1.5fr;
+  gap: 80px;
+}
+.contact-intro{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.contact-item{
+    display:flex;
+    color:#171717;
+    flex-direction: colums;
+    gap: 7px;
+}
+.from-group{
+    display:flex;
+    flex-direction: colums;
+    gap: 7px;
+}
+.contact-item-lable{
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #030303
+}
+
+
+.contact-item a{
+    margin: 0;
+    color: #092f80;
+    text-decoration: none;
+}
+.contact-links{
+    display: flex;
+    gap: 18px;
+}
+.contact-links a{
+    color: #15138a;
+    text-decoration: none;
+}
+.form-group-link{
+    font-size: 12px;
+    color: #6f6c66;
+}
+.form-group-lable{
+    font-size: 12px;
+    color:#6f6c66;
+}
+.form-group input,
+.form-group textarea{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 10px;
+    border-bottom: 1px solid #ccc;
+    border-radius: 30px;
+    background: transparent;
+    font-family: inherit;
+    outline: none;
+    font-size: 14px;
+    border-color: #8a6a45;
+}
+.font-group input:focus,
+.form-group textarea:focus{
+    border-bottom: #111;
+
+}
+.form-group textarea{
+    resize:vertical;
+    min-height: 100px;
+}
+.contact-btn{
+    width: fit-content;
+    padding: 13px 20px;
+    border: 1 px solid #171717;
+    border-radius:7px;
+    background: #171717;
+    color:#ffffff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-btn:hover{
+    background:#8a6a45;
+    border-color: #8a6a45;
+    transform: translateY(-2px);
+}
+.contact-btn span{
+    margin-left: 15px;
+    transition: 0.3s;
+}
