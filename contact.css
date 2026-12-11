@@ -1,10 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-.contact{
-    padding: 90px 0;
-    color:black;
+html, body {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+.contact {
+    padding: 50px 0;
+    color: black;
     width: 100%;
     min-height: 100vh;
     background: #ececdb;
+    box-sizing: border-box;
 }
 .contact-container{
  
@@ -26,9 +37,8 @@
     color:#8a6a45;
 }
 .contact-container p{
-    position: relative;
-    top: -125px;
-    left: 650px;
+    margin: 15px 0;
+    line-height: 1.6;
 }
 .contact-header h2{
     margin: 15px 0;
@@ -48,18 +58,22 @@
 .contact-main{
     display:grid;
     grid-template-columns:1fr 1.5fr;
-  gap: 80px;
+  gap: 50px;
+  width: 100%;
 }
 .contact-intro{
     display: flex;
     flex-direction: column;
     gap: 25px;
+    min-width: 0;
 }
 .contact-form{
     display: flex;
     flex-direction: column;
-    gap: 25px;
+    gap: 15px;
+    min-width:0;
 }
+
 .contact-item{
     display:flex;
     color:#171717;
@@ -121,17 +135,7 @@
     resize:vertical;
     min-height: 100px;
 }
-.contact-btn{
-    width: fit-content;
-    padding: 13px 20px;
-    border: 1 px solid #171717;
-    border-radius:7px;
-    background: #171717;
-    color:#ffffff;
-    font-weight: 700;
-    cursor: pointer;
-    transition: 0.3s;
-}
+
 .contact-btn:hover{
     background:#8a6a45;
     border-color: #8a6a45;
@@ -140,4 +144,45 @@
 .contact-btn span{
     margin-left: 15px;
     transition: 0.3s;
+}
+
+.contact-ckt:hover{
+    background:#8a6a45;
+    border-color: #8a6a45;
+    transform: translateY(-2px);
+    
+}
+.contact-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+.contact-btn {
+    width: fit-content;
+    padding: 13px 20px;
+    border: 1px solid #171717;
+    border-radius: 7px;
+    background: #171717;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-ckt {
+    width: fit-content;
+    padding: 13px 20px;
+    border: 1px solid #171717;
+    border-radius: 7px;
+    background: #171717;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-ckt a{
+    color:#f7f1f1;
+    text-decoration: none;
+     color: inherit;
 }
