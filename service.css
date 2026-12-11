@@ -1,4 +1,20 @@
-.services{
+
+@media (max-width: 768px) {
+
+    .service-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+    .service-title {
+        font-size: 32px;
+    }
+
+}.services{
     padding: 140px 6%;
     background: #f7f8fa;
 }
