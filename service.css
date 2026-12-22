@@ -33,7 +33,7 @@
 .services-lable{
 display: inline-block;
 margin-bottom: 18px;
-color: #2563eb;
+color: #4E342E;
 font-size:13px;
 font-weight: 700;
 letter-spacing:1.5px;
@@ -46,7 +46,7 @@ letter-spacing:1.5px;
     letter-spacing: -2px;
 }
 .services-header h2 span{
-    color: #2563eb;
+    color: #4E342E;
 }
 .services-intro{
     max-width: 360px;
@@ -72,7 +72,7 @@ letter-spacing:1.5px;
 }
 .service-number{
     margin-bottom: 18px;
-    color: #2563eb;
+    color: #4E342E;
     font-size: 12px;
     font-weight: 700;
 }
@@ -257,7 +257,7 @@ letter-spacing:1.5px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    color: #2563eb;
+    color: #4E342E;
     font-size: 12px;
     font-weight:700;
 }
@@ -346,7 +346,7 @@ letter-spacing:1.5px;
 .cta-label{
     display: inline-block;
     margin-bottom: 23px;
-    color: #2563eb;
+    color: #4E342E;
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -359,7 +359,7 @@ letter-spacing:1.5px;
     letter-spacing: -2px;
 }
 .cta-container h2 span{
-    color:#2563eb;
+    color:#FFFFFF;
 }
 .cta-container p{
     max-width: 560px;
@@ -383,7 +383,7 @@ letter-spacing:1.5px;
     transition: 0.3s ease;
 }
 .ctn-btn:hover{
-    background:#2563eb;
+    background:#CC5500;
     color: #ffffff;
     transform: translateY(-3px);
 }
