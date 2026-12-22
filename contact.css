@@ -49,6 +49,7 @@
     padding: 50px 0;
     color: black;
     width: 100%;
+    max-width:1200px;
     min-height: 100vh;
     background: #ececdb;
     box-sizing: border-box;
@@ -71,6 +72,7 @@
     font-size: 11px;
     letter-spacing: 2px;
     color:#8a6a45;
+    margin:50px auto;
 }
 .contact-container p{
     margin: 15px 0;
