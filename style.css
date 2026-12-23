@@ -171,7 +171,7 @@ transform: translateY(-2px);
     color:#ffffff;
 }
 .primary-btn:hover{
-    background: #256eeb;
+    background: #CC5500;
     transform: translateY(0px);
 
 }
@@ -182,7 +182,7 @@ transform: translateY(-2px);
 }
 .secondary-btn:hover{
     border-color:#2563eb;
-    color:#2563eb;
+    color:#CC5500;
     transform:translateY(0px); 
 }
 .hero-visual{
